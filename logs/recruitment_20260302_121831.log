@@ -1,0 +1,5 @@
+2026-03-02 12:27:47,701 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-02 12:29:47,011 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-02 12:37:35,713 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-02 12:47:38,890 - openai._base_client - INFO - Retrying request to /chat/completions in 0.383110 seconds
+2026-03-02 12:50:24,651 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
